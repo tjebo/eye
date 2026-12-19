@@ -22,7 +22,7 @@ Description: There is no ophthalmic researcher who has not had headaches from
     Beck et al. (2003) <doi:10.1016/s0002-9394(02)01825-1> and 
     Bach (2007) <https://michaelbach.de/sci/acuity.html>.
 License: MIT + file LICENSE
-URL: https://github.com/tjebo/eye
+URL: https://github.com/tjebo/eye, https://tjebo.github.io/eye/, http://va-converter.com/eye/, http://tjebo.github.io/eye/
 BugReports: https://github.com/tjebo/eye/issues
 Language: en-US
 Encoding: UTF-8
