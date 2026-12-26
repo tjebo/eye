@@ -1,12 +1,14 @@
-citHeader("To cite eye in publications, please use:")
+published <- meta[["Date/Publication"]]
+if (is.null(published)) published <- Sys.Date()
 
 bibentry(
-  bibtype    = "manual",
-  title    = "The eye package for R: A tool to facilitate analysis of ophthalmic data",
-  author   = "Tjebo F.C. Heeren",
-  year     = 2021,
-  address = "London, UK",
-  note   = "version 1.3",
-  url      = "https://github.com/tjebo/eye",
-  textVersion = "T.F.C. Heeren. The eye package for R: A tool for ophthalmic data analysis, London, UK, 2021."
+  bibtype = "Manual",
+  key     = "eye",
+  title   = "eye: Analysis of Eye Data",
+  author  = person(c("Tjebo", "F.", "C."), "Heeren"),
+  year    = substr(published, 1, 4),
+  note    = paste("R package version", meta$Version),
+  doi     = "10.32614/CRAN.package.eye",
+  url     = "https://github.com/tjebo/eye",
+  header  = "To cite eye in publications, please use:"
 )
