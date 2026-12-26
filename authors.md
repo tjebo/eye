@@ -12,14 +12,15 @@
 Source:
 [`inst/CITATION`](https://github.com/tjebo/eye/blob/master/inst/CITATION)
 
-T.F.C. Heeren. The eye package for R: A tool for ophthalmic data
-analysis, London, UK, 2021.
+Heeren TFC (2026). *eye: Analysis of Eye Data*.
+[doi:10.32614/CRAN.package.eye](https://doi.org/10.32614/CRAN.package.eye).
+R package version 1.3.0.9000, <https://github.com/tjebo/eye>.
 
-    @Manual{,
-      title = {The eye package for R: A tool to facilitate analysis of ophthalmic data},
-      author = {Tjebo F.C. Heeren},
-      year = {2021},
-      address = {London, UK},
-      note = {version 1.3},
+    @Manual{eye,
+      title = {eye: Analysis of Eye Data},
+      author = {Tjebo F. C. Heeren},
+      year = {2026},
+      note = {R package version 1.3.0.9000},
+      doi = {10.32614/CRAN.package.eye},
       url = {https://github.com/tjebo/eye},
     }
